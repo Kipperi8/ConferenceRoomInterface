@@ -1,5 +1,11 @@
-Annettuun ohjeistukseen lisäsin toimintalogiikkaan oman oletuksen, että varaus tulee sijoittua arkipäiville ja klo 8-16 väliselle ajalla. Tämä olettamus pohjautuu siihen, että esimerkkiasiakkaalla työskennellään toimistoaikoina.
+Tässä on suoritettu analyysia kolmen kysymyksen pohjalta.
 
+Kysymykset:
+1. Mitä tekoäly teki hyvin? 
+2. Mitä tekoäly teki huonosti? 
+3. Mitkä olivat tärkeimmät parannukset, jotka teit tekoälyn tuottamaan koodiin ja miksi?
+
+Vastaukset:
 1. Selkeän ja tarkan ohjeistuksen sekä tarkentavien kysymysten jälkeen tekoäly loi sovellukselle hyvän kansiorakenteen. Tässä kansiorakenteessa on selkeä jaottelu toiminnallisuuksien ja niitä tukevien luokkien välillä. Tekoäly loi ilman erillistä kehoitusta kattavat testitapaukset, jolla testasi toiminnallisuudet ja toimintalogiikan. Koodia on helppo lukea (hyvin jäsennelty), jota tukee selkeät kommentit. Virheenkäsittely on otettu hyvin huomioon.
 Rivivaihtoa koskevaan ongelmaan tekoäly löysi ratkaisun, mikä samalla paransi varauksen tekoa. Esimerkiksi jos antoi päivämäärän väärässä muodossa, niin sovellus ilmoitti siitä vasta sen jälkeen, kun kaikki muut tarvittavat tiedot oli annettu -> nyt ei pääse etenemään varauksen teossa ennen kuin päivämäärä on annettu oikeassa muodossa ja noudattaa toimintalogiikkaa.
 

@@ -1,6 +1,6 @@
 // tässä tehtävässä on käytetty GitHub Copilotia, jossa käytetty kielimalli on Claude Haiku 4.5
 
-User: Haluan, että luot yksinkertaisen kokoushuoneiden varausrajapinnan. Ohjelmointikielenä käytä JavaScriptiä. Sen tulee pystyä tarjoamaan käyttäjille nämä toiminnot:
+-------User: Haluan, että luot yksinkertaisen kokoushuoneiden varausrajapinnan. Ohjelmointikielenä käytä JavaScriptiä. Sen tulee pystyä tarjoamaan käyttäjille nämä toiminnot:
 
 1. Varauksen luonti; Varaa huone tietylle aikavälille
 2. Varauksen peruutus; Poista varaus
@@ -21,7 +21,7 @@ Varaus; id, huone_id, nimi, pvm, aloitusaika, lopetusaika
 
 Älä tee olettamuksia, vaan pysy annetussa ohjeistuksessa. Epäselvissä tilanteissa voit kysyä tarkentavia kysymyksiä.
 
-GitHub Copilot: Kiitos selkeästä ohjeistuksesta! Ennen kuin aloitan toteutuksen, minulla on muutama tarkentava kysymys:
+-----GitHub Copilot: Kiitos selkeästä ohjeistuksesta! Ennen kuin aloitan toteutuksen, minulla on muutama tarkentava kysymys:
 
 1. **Päivämäärä ja aikamuoto**: Miten käyttäjä syöttää päivämäärän ja ajat? Esimerkiksi:
    - Päivämäärä: `"2026-01-30"` (YYYY-MM-DD)?
@@ -45,7 +45,7 @@ GitHub Copilot: Kiitos selkeästä ohjeistuksesta! Ennen kuin aloitan toteutukse
 
 Vastaa näihin, niin voin luoda täysin vaatimusten mukaisen toteutuksen.
 
-User: Tässä vastauksia kysymyksiisi.
+-------User: Tässä vastauksia kysymyksiisi.
 
 1. Päivämäärä tulee olla muodossa DD-MM-YYYY ja ajat HH:mm
 2. Interaktiivisen CLI-sovelluksen, joka on Node.js pohjainen
@@ -56,7 +56,7 @@ Huone 3; id = 1003, nimi = 'Kokoushuone C'
 4. Ihmisluettavassa tekstimuodossa
 5. Varauksen nimi-kentällä tarkoitetaan henkilön nimeä. Kentän tulee hyväksyä syötteet, jotka annetaan muodossa "etunimi sukunimi"
 
-GitHub Copilot: Kiitos vastauksista! Nyt minulla on kaikki tiedot. Luon Node.js-pohjaisen interaktiivisen CLI-sovelluksen kokoushuoneiden varausrajapintaa varten. 
+-----GitHub Copilot: Kiitos vastauksista! Nyt minulla on kaikki tiedot. Luon Node.js-pohjaisen interaktiivisen CLI-sovelluksen kokoushuoneiden varausrajapintaa varten. 
 
 Generating plan to create a new workspace
 
@@ -197,9 +197,9 @@ Kaikki testit menevät läpi onnistuneesti! Sovellus on valmis tuotantokäyttö�
 
 Made changes.
 
-User: Sovelluksen ollessa käynnissä numeron tai kirjaimen syöttäminen ja poistaminen lisää uuden rivin terminaalissa. Miksi näin tapahtuu?
+------User: Sovelluksen ollessa käynnissä numeron tai kirjaimen syöttäminen ja poistaminen lisää uuden rivin terminaalissa. Miksi näin tapahtuu?
 
-Github Copilot: Ongelma johtuu siitä, että `prompt-sync`-kirjasto on yksinkertainen readline-pohjainen kirjasto, joka **näyttää jokaisen näppäimen painalluksen uudella rivillä**. Tämä on sen normaali käyttäytyminen eikä ole virhe sovelluksessasi.
+-------Github Copilot: Ongelma johtuu siitä, että `prompt-sync`-kirjasto on yksinkertainen readline-pohjainen kirjasto, joka **näyttää jokaisen näppäimen painalluksen uudella rivillä**. Tämä on sen normaali käyttäytyminen eikä ole virhe sovelluksessasi.
 
 Parempi ratkaisu on vaihtaa **advanced input-kirjastoon**, kuten `inquirer.js` tai `prompts`, jotka tarjoavat paljon parempaa käyttäjäkokemusta interaktiivisissa sovelluksissa.
 
@@ -276,7 +276,7 @@ Sovellus on nyt valmis käyttöön ilman termiönä raportoitua ongelmaa! 🎉
 
 Made changes.
 
-User: Miksi funktion displayMenu() poistaminen aiheuttaa sen, että sovellus ei käynnisty? Älä tee korjauksia.
+------User: Miksi funktion displayMenu() poistaminen aiheuttaa sen, että sovellus ei käynnisty? Älä tee korjauksia.
 
 Github Copilot: Ongelma on siinä, että vaikka `displayMenu()` funktio on nyt **tyhjä** (ei tee mitään), se on silti **kutsuttu** `main()` funktian sisällä:
 
@@ -302,9 +302,9 @@ ReferenceError: displayMenu is not defined
 
 Alkuperäisessä versiossani `displayMenu()` sisälsi ASCII art -valiikon, joka näytettiin joka kierroksella. Nyt se on yksinkertaisesti tyhjä funktio, mutta se pitää pitää olemassa kutsuaksesi sitä.
 
-User: Onko node_modules -kansion jokainen node.js moduuli tarpeellinen, jotta sovellus toimii? Mikäli ei ole, niin listaa vain tarpeelliset. Älä tee korjauksia tai muokkauksia.
+------User: Onko node_modules -kansion jokainen node.js moduuli tarpeellinen, jotta sovellus toimii? Mikäli ei ole, niin listaa vain tarpeelliset. Älä tee korjauksia tai muokkauksia.
 
-GitHub Copilot: Ei, kaikki moduulit eivät ole tarpeellisia. Tässä analyysi:
+-----GitHub Copilot: Ei, kaikki moduulit eivät ole tarpeellisia. Tässä analyysi:
 
 ## Suoraan tarpeellinen:
 - **inquirer** - Ainoa moduuli, jota sovellus käyttää suoraan koodissa
